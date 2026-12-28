@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8"><title>1-2-3 test harness</title>
+<link rel="stylesheet" href="../data/font.css">
+<style>body{background:#000;color:#aaa;font:16px/1.25 'IBM VGA',monospace;margin:16px}.bad{color:#f55}pre{margin:0;white-space:pre-wrap}</style>
+<h1 style="font-size:16px">1-2-3 test harness</h1><pre id="view"></pre>
+<script>window.onerror = (m, f, l) => { const p = document.createElement('pre'); p.id = 'crash'; p.textContent = m + ' ' + f + ':' + l; document.body.appendChild(p); };</script>
+<script src="../data/samples.js"></script><script src="../data/tutor.js"></script><script src="../data/original.js"></script>
+<script src="../js/engine.js"></script><script src="../js/wk1.js"></script><script src="../js/app.js"></script><script src="../js/graph.js"></script>
+<script src="../js/tables.js"></script><script src="../js/commands.js"></script><script src="../js/menus.js"></script><script src="../js/macro.js"></script><script src="../js/screen.js"></script>
+<script src="tests.js"></script>
